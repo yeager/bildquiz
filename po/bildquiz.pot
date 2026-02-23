@@ -1,0 +1,98 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-02-23 09:22+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/main.py:18
+msgid "Animals"
+msgstr ""
+
+#: src/main.py:29
+msgid "Food"
+msgstr ""
+
+#: src/main.py:40
+msgid "Jobs"
+msgstr ""
+
+#: src/main.py:51
+msgid "Actions"
+msgstr ""
+
+#: src/main.py:62
+msgid "Emotions"
+msgstr ""
+
+#: src/main.py:141
+msgid "Next Question"
+msgstr ""
+
+#: src/main.py:158
+msgid "Question"
+msgstr ""
+
+#: src/main.py:161
+msgid "Find:"
+msgstr ""
+
+#: src/main.py:253
+msgid "Fantastic! You're amazing!"
+msgstr ""
+
+#: src/main.py:255
+msgid "Great job! Keep it up!"
+msgstr ""
+
+#: src/main.py:257
+msgid "Good work! Practice more!"
+msgstr ""
+
+#: src/main.py:259
+msgid "Keep trying! You can do it!"
+msgstr ""
+
+#: src/main.py:266
+msgid "Correct"
+msgstr ""
+
+#: src/main.py:279
+msgid "Picture Quiz"
+msgstr ""
+
+#: src/main.py:303
+msgid "Picture Quiz!"
+msgstr ""
+
+#: src/main.py:308
+msgid "Listen and find the right picture!"
+msgstr ""
+
+#: src/main.py:355 src/main.py:404
+msgid "Back"
+msgstr ""
+
+#: src/main.py:360
+msgid "Choose Difficulty"
+msgstr ""
+
+#: src/main.py:368
+msgid "2 pictures"
+msgstr ""
+
+#: src/main.py:368
+msgid "4 pictures"
+msgstr ""

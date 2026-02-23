@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Picture Quiz
+Name[sv]=ubildquiz
+Comment=Interactive visual quiz app with ARASAAC pictograms
+Exec=bildquiz
+Icon=org.example.bildquiz
+Terminal=false
+Type=Application
+Categories=Education;Game;
+StartupNotify=true
