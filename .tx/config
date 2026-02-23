@@ -1,0 +1,8 @@
+[main]
+host = https://www.transifex.com
+
+[o:danielnylander:p:bildquiz:r:bildquiz-pot]
+file_filter = po/<lang>.po
+source_file = po/bildquiz.pot
+source_lang = en
+type = PO
