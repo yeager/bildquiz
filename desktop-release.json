@@ -1,0 +1,12 @@
+{
+  "name": "bildquiz",
+  "version": "1.0.1",
+  "module": "bildquiz",
+  "python_path": "src",
+  "entry": "main:main",
+  "icon": "org.example.bildquiz",
+  "description": "bildquiz desktop application",
+  "deb_depends": "gir1.2-adw-1, gir1.2-gtk-4.0, python3 (>= 3.10), python3-gi, python3-requests",
+  "rpm_depends": "gtk4, libadwaita, python3 >= 3.10, python3-gobject, python3-requests",
+  "license": "GPL-3.0-or-later"
+}
