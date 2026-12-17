@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
-  <circle cx="64" cy="64" r="58" fill="#4CAF50" stroke="#2E7D32" stroke-width="4"/>
-  <text x="64" y="74" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white" text-anchor="middle">APP</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Picture recognition quiz</title>
+  <defs><linearGradient id="background" x2="0" y2="1"><stop stop-color="#439fce"/><stop offset="1" stop-color="#215d98"/></linearGradient></defs>
+  <rect x="8" y="12" width="112" height="110" rx="25" fill="#215d98"/>
+  <rect x="8" y="6" width="112" height="110" rx="25" fill="url(#background)"/>
+  <rect x="23" y="26" width="69" height="71" rx="9" fill="#fff" transform="rotate(-8 58 61)"/><rect x="28" y="30" width="59" height="50" rx="5" fill="#bfe8f4" transform="rotate(-8 58 61)"/><circle cx="44" cy="44" r="7" fill="#ffcb58"/><path d="m28 73 18-21 15 13 9-9 17 20Z" fill="#43b091"/><circle cx="91" cy="84" r="23" fill="#ffca58"/><path d="M83 78c0-11 17-11 17-1 0 7-9 7-9 13" fill="none" stroke="#24577f" stroke-width="5" stroke-linecap="round"/><circle cx="91" cy="98" r="2.8" fill="#24577f"/>
 </svg>
